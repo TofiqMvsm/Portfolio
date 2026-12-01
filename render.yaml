@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tofig-portfolio
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    # React Router handles the routes, so every path must serve index.html
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

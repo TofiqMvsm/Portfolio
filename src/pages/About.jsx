@@ -21,7 +21,7 @@ const About = () => {
             Here's My Story
           </h1>
           <p>
-            Hi, I'm Tofig Movsumov, a first-year Computer Science student at University of Tartu.I started my journey in tech with frontend development,
+            Hi, I'm Tofig Movsumov, a second-year Master's student in Computer Science at the University of Tartu. I started my journey in tech with frontend development,
             which sparked my curiosity to understand the entire stack of web
             development. That curiosity led me to explore backend technologies
             like Node.js through self-paced learning, including Udemy courses.
@@ -63,8 +63,14 @@ const About = () => {
           <div className="flex justify-center items-center flex-wrap gap-8">
             {skillData.map((e) => {
               return (
-                <div key={e.image}>
-                  <img src={e.image} alt={e.caption} />
+                <div key={e.caption}>
+                  {e.icon ? (
+                    <div className="w-[100px] h-[100px] mx-auto flex justify-center items-center">
+                      <e.icon size={76} color={e.color} aria-hidden="true" />
+                    </div>
+                  ) : (
+                    <img src={e.image} alt={e.caption} />
+                  )}
                   <p className={`${dark ? "text-white" : "text-[#374151]"}`}>
                     {e.caption}
                   </p>

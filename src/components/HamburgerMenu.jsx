@@ -4,6 +4,7 @@ import { IoMdClose } from "react-icons/io";
 import { useContext, useState } from "react";
 import { ProjectContext } from "../context/ProjectContext";
 import { Link } from "react-router-dom";
+import resume from "../assets/resume.pdf";
 
 export default function HamburgerMenu() {
   const { showMenu, setShowMenu, dark, setChangeDark } =
@@ -35,11 +36,14 @@ export default function HamburgerMenu() {
               <Link to="/about">About</Link>
             </li>
             <li onClick={() => setShowMenu(false)} className="font-medium ">
+              <Link to="/experience">Experience</Link>
+            </li>
+            <li onClick={() => setShowMenu(false)} className="font-medium ">
               <Link to="/projects">Projects</Link>
             </li>
 
             <li onClick={() => setShowMenu(false)} className="font-medium ">
-              <a href="../../public/resume.pdf" target="_blank">
+              <a href={resume} target="_blank">
                 Resume
               </a>
             </li>

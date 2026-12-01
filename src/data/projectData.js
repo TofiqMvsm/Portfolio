@@ -42,7 +42,7 @@ export const projectData = [
       "Redux Toolkit",
     ],
     description:
-      "The Netflix Clone project is a collaborative effort that replicates the popular streaming platform Netflix. Built using React and Firebase, it offers users a wide range of functionalities, including browsing and watching various movies and TV series fetched dynamically from the TMDb API. Users can interact with the application by liking their favorite content and exploring different categories such as films, series, TV shows, and cartoons. This project not only showcases technical skills but also demonstrates collaboration and learning experiences gained through ",
+      "The Netflix Clone project is a collaborative effort that replicates the popular streaming platform Netflix. Built using React and Firebase, it offers users a wide range of functionalities, including browsing and watching various movies and TV series fetched dynamically from the TMDb API. Users can interact with the application by liking their favorite content and exploring different categories such as films, series, TV shows, and cartoons. This project not only showcases technical skills but also demonstrates collaboration and learning experiences gained through teamwork.",
     img:img2,
     href: "https://netflixproject-n857.onrender.com",
     source: "https://github.com/nivrep1/netflixProject/tree/main",

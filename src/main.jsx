@@ -7,6 +7,7 @@ import ErrorPage from "./pages/ErrorPage"
 import Layout from './pages/Layout'
 import About from './pages/About'
 import Projects from './pages/Projects'
+import Experience from './pages/Experience'
 import ProjectContextProvider from './context/ProjectContext'
 
 const router = createBrowserRouter([
@@ -22,6 +23,10 @@ const router = createBrowserRouter([
       {
         path : '/',
         element : <Home/>
+      },
+      {
+        path : 'experience',
+        element : <Experience/>
       },
       {
         path : 'projects',

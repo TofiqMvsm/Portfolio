@@ -1,6 +1,6 @@
 import React, { useContext, useState } from "react";
 import { FaGithub } from "react-icons/fa";
-import { FiMessageCircle } from "react-icons/fi";
+import { MdEmail } from "react-icons/md";
 import { FaLinkedinIn } from "react-icons/fa6";
 import { ProjectContext } from "../context/ProjectContext";
 const Footer = () => {
@@ -33,9 +33,19 @@ const Footer = () => {
               <FaLinkedinIn className="social transition-all duration-200" />
             </a>
           </li>
+
+          <li
+            className={`w-[40px] h-[40px] rounded-full ${
+              dark ? "social-link-dark" : "social-link-light"
+            }  flex justify-center items-center text-2xl social-link transition-all duration-200`}
+          >
+            <a href="mailto:movsumovtofig@gmail.com" aria-label="Email">
+              <MdEmail className="social transition-all duration-200" />
+            </a>
+          </li>
         </ul>
       </div>
-      <p className="text-[#9296a0] ">Coded by Tofig Movsumov - 2024</p>
+      <p className="text-[#9296a0] ">Coded by Tofig Movsumov - 2027</p>
     </footer>
   );
 };

@@ -12,8 +12,8 @@ const Home = () => {
   return (
     <section
       className={`${
-        dark ? "dark:bg-gray-900" : "bg-white"
-      } text-center relative h-screen flex flex-col justify-center items-center gap-5 px-5`}
+        dark ? "bg-gray-900" : "bg-white"
+      } text-center relative min-h-screen py-8 flex flex-col justify-center items-center gap-5 px-5`}
     >
       <div
         className={`profile-home w-[200px] h-[200px] border-[5px] rounded-full ${
@@ -36,7 +36,8 @@ const Home = () => {
       <h1 className="font-semibold text-7xl capitalize heading">
         Tofig Movsumov
       </h1>
-      <p className="w-[50%] text-[17px]">
+      <h2 className="font-medium text-2xl">DevOps &amp; Cloud Enthusiast</h2>
+      <p className="w-full md:w-[50%] text-[17px]">
         A passionate future DevOps engineer with a background in web
         development, self-motivated and eager to learn new technologies
       </p>

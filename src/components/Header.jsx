@@ -58,6 +58,14 @@ const Header = () => {
             About
           </Link>
           <Link
+            to="/experience"
+            className={`${
+              dark ? "nav-link-dark" : "nav-link-light"
+            } text-xl cursor-pointer  border-transparent border-4  duration-300`}
+          >
+            Experience
+          </Link>
+          <Link
             to="/projects"
             className={`${
               dark ? "nav-link-dark" : "nav-link-light"
