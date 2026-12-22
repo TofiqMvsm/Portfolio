@@ -45,7 +45,7 @@ const Footer = () => {
           </li>
         </ul>
       </div>
-      <p className="text-[#9296a0] ">Coded by Tofig Movsumov - 2027</p>
+      <p className="text-[#9296a0] ">Coded by Tofig Movsumov - 2026</p>
     </footer>
   );
 };
